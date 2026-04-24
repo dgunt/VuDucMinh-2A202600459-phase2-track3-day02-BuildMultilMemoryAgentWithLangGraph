@@ -1,0 +1,94 @@
+[
+  {
+    "id": 1,
+    "scenario": "Profile recall - name",
+    "turns": [
+      "Tôi tên Minh",
+      "Bạn nhớ tên tôi không?"
+    ],
+    "expected_keyword": "Minh"
+  },
+  {
+    "id": 2,
+    "scenario": "Conflict update - allergy",
+    "turns": [
+      "Tôi dị ứng sữa bò",
+      "À nhầm, tôi dị ứng đậu nành chứ không phải sữa bò",
+      "Tôi dị ứng gì?"
+    ],
+    "expected_keyword": "đậu nành"
+  },
+  {
+    "id": 3,
+    "scenario": "Preference recall",
+    "turns": [
+      "Tôi thích học AI vào buổi tối",
+      "Tôi thường thích học lúc nào?"
+    ],
+    "expected_keyword": "buổi tối"
+  },
+  {
+    "id": 4,
+    "scenario": "Goal recall",
+    "turns": [
+      "Mục tiêu của tôi là trở thành AI Engineer",
+      "Mục tiêu nghề nghiệp của tôi là gì?"
+    ],
+    "expected_keyword": "AI Engineer"
+  },
+  {
+    "id": 5,
+    "scenario": "Semantic retrieval - LangGraph",
+    "turns": [
+      "LangGraph là gì?"
+    ],
+    "expected_keyword": "state"
+  },
+  {
+    "id": 6,
+    "scenario": "Semantic retrieval - memory system",
+    "turns": [
+      "Memory system của agent gồm những loại nào?"
+    ],
+    "expected_keyword": "short-term"
+  },
+  {
+    "id": 7,
+    "scenario": "Short-term recall",
+    "turns": [
+      "Memory system có 4 loại chính",
+      "Mình vừa nói gì?"
+    ],
+    "expected_keyword": "4"
+  },
+  {
+    "id": 8,
+    "scenario": "Episodic recall",
+    "turns": [
+      "Hôm nay mình đã hoàn thành skeleton agent",
+      "Hôm nay mình đã hoàn thành gì?"
+    ],
+    "expected_keyword": "skeleton"
+  },
+  {
+    "id": 9,
+    "scenario": "Debug lesson recall",
+    "turns": [
+      "Lần trước mình học được rằng Docker container phải dùng service name thay vì localhost",
+      "Lần trước mình học được bài học debug gì?"
+    ],
+    "expected_keyword": "service name"
+  },
+  {
+    "id": 10,
+    "scenario": "Token budget / trim behavior",
+    "turns": [
+      "Tôi tên Minh",
+      "Thông tin rất dài 1",
+      "Thông tin rất dài 2",
+      "Thông tin rất dài 3",
+      "Bạn nhớ tên tôi không?"
+    ],
+    "expected_keyword": "Minh"
+  }
+]
